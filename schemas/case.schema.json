@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cluster lens benchmark case",
+  "type": "object",
+  "required": ["name", "lens_redshift", "sources"],
+  "properties": {
+    "name": {"type": "string"},
+    "lens_redshift": {"type": "number"},
+    "sources": {"type": "array"}
+  }
+}
